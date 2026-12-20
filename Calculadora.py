@@ -1,3 +1,4 @@
+import math
 from Potencia import potencia
 def sumar(a, b):
     return a + b
@@ -14,6 +15,10 @@ def dividir(a, b):
         return "Error: division por cero"
 
     return a / b
+
+def raiz (a,b):
+    return 
+
 
 print(sumar(10, 5))
 print(restar(10, 5))

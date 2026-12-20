@@ -1,5 +1,7 @@
 import math
+
 from Potencia import potencia
+
 def sumar(a, b):
     return a + b
 
@@ -16,12 +18,17 @@ def dividir(a, b):
 
     return a / b
 
-def raiz (a,b):
-    return 
+def raiz (a,b=None):
+    return math.sqrt(a)
 
 
-print(sumar(10, 5))
-print(restar(10, 5))
-print(multiplicar(10,5))
-print(dividir(10, 5))
-print(potencia(10, 5))
+
+Parametro1 = int(input('ingresa el primer numero : '))
+Parametro2 = int(input('ingresa el segundo numero : '))
+
+print(restar(Parametro1,Parametro2))
+print(multiplicar(Parametro1,Parametro2))
+print(dividir(Parametro1, Parametro2))
+print(potencia(Parametro1, Parametro2))
+print(raiz(Parametro1,Parametro2))
+

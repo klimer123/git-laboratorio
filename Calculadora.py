@@ -1,3 +1,4 @@
+from Potencia import potencia
 def sumar(a, b):
     return a + b
 
@@ -17,4 +18,5 @@ def dividir(a, b):
 print(sumar(10, 5))
 print(restar(10, 5))
 print(multiplicar(10,5))
-print(dividir(10,5))
+print(dividir(10, 5))
+print(potencia(10, 5))
